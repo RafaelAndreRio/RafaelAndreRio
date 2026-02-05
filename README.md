@@ -1,4 +1,4 @@
-## Hi there 👋
+## Cybersecurity & Tech Explorer 👋
 I hold a Degree in Computer Engineering, with a strong focus on networks, cybersecurity, and IoT systems, and I am currently pursuing a Postgraduate Degree in Cybersecurity, where I am deepening my knowledge in areas such as vulnerability analysis, wireless networks, modern cryptography, and identity and access management.
 
 I have a solid programming background (C, Python, Java, JavaScript, and Bash), which I use primarily as a tool for automation, system analysis, network support, and building technical solutions, particularly in security- and IoT-related contexts. Programming allows me to better understand how systems operate under the hood and to approach problems in a practical, efficient way.
