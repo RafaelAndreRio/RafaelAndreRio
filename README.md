@@ -1,5 +1,15 @@
 ## Hi there 👋
+I hold a Degree in Computer Engineering, with a strong focus on networks, cybersecurity, and IoT systems, and I am currently pursuing a Postgraduate Degree in Cybersecurity, where I am deepening my knowledge in areas such as vulnerability analysis, wireless networks, modern cryptography, and identity and access management.
 
+I have a solid programming background (C, Python, Java, JavaScript, and Bash), which I use primarily as a tool for automation, system analysis, network support, and building technical solutions, particularly in security- and IoT-related contexts. Programming allows me to better understand how systems operate under the hood and to approach problems in a practical, efficient way.
+
+Throughout my academic and technical journey, I have developed hands-on projects involving microcontrollers and embedded systems (Arduino, ESP32, Raspberry Pi), working with communication technologies such as Wi-Fi, Bluetooth, ESP-NOW, and LoRa. These projects include monitoring devices, automation solutions, and alert systems, combining hardware, software, and networking.
+
+In the cybersecurity domain, I have been strengthening my skills in SOC operations, log analysis, incident investigation, the MITRE ATT&CK framework, and threat intelligence, with practical experience using tools such as Splunk, Wireshark, VirusTotal, and SIEM platforms. I approach security with an analytical mindset, strong attention to detail, and a focus on detection and prevention.
+
+My professional background also includes experience in high-pressure, team-oriented environments outside the tech industry, which helped me develop strong communication skills, adaptability, and resilience. These qualities now directly support my work in technical and security-focused roles.
+
+Driven by curiosity and continuous learning, I am motivated by the challenge of understanding how systems work, communicate, and can be effectively secured. I am seeking opportunities where I can grow as a professional in Cybersecurity, Networks, or IoT, while contributing in a practical and meaningful way to the security and reliability of systems.
 <!--
 **RafaelAndreRio/RafaelAndreRio** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
